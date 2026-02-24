@@ -1,0 +1,22 @@
+[package]
+name = "shallow_guess_trainer"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "train"
+path = "src/bin/train.rs"
+
+[[bin]]
+name = "export"
+path = "src/bin/export.rs"
+
+[dependencies]
+candle-core = { version = "0.9", features = ["cuda"] }
+candle-nn = { version = "0.9", features = ["cuda"] }
+safetensors = "0.4"
+memmap2 = "0.9"
+rand = "0.8"
+indicatif = "0.17"
+ctrlc = "3.4"
+chrono = "0.4"
